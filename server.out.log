@@ -1,0 +1,29 @@
+INFO:     127.0.0.1:63574 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61513 - "GET /api/campaigns/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56478 - "GET /api/dashboard/campaign-analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61337 - "GET /api/contacts/meta/tags?limit=12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/contacts/?limit=250 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61337 - "GET /api/contacts/meta/tags?limit=12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61337 - "GET /api/contacts/69c4feb4eee05ea914d167bd HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/emails/?contact_id=69c4feb4eee05ea914d167bd&limit=8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "POST /api/contacts/69c4feb4eee05ea914d167bd/profile-ai HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/contacts/?limit=250 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53944 - "GET /api/contacts/meta/tags?limit=12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53944 - "GET /api/contacts/69c4feb4eee05ea914d167bd HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56061 - "GET /api/emails/?contact_id=69c4feb4eee05ea914d167bd&limit=8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59379 - "GET /api/contacts/?limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59379 - "GET /api/emails/?contact_id=69c4feb4eee05ea914d167bd&limit=12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51431 - "POST /api/emails/generate-draft HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57808 - "GET /api/emails HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57808 - "GET /api/contacts HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59059 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57808 - "GET /api/contacts/?limit=500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59059 - "POST /api/emails/sync-inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59059 - "GET /api/emails HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57808 - "GET /api/contacts HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65028 - "GET /api/emails/?contact_id=69c4feb4eee05ea914d167bd&limit=12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65028 - "POST /api/emails/generate-draft HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65028 - "POST /api/emails/send HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65028 - "GET /api/emails/?contact_id=69c4feb4eee05ea914d167bd&limit=12 HTTP/1.1" 200 OK
